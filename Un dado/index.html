@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Programa de Dado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Simulación de Lanzamientos de Dado 🎲</h1>
+
+<div class="container">
+
+    <!-- IZQUIERDA -->
+    <div class="left">
+
+        <label>¿Cuántos tiros quieres?</label>
+        <input type="number" id="tirosInput" value="20" min="1">
+
+        <br><br>
+
+        <button onclick="simular()">Lanzar</button>
+
+        <div id="dice">🎲</div>
+
+        <p id="status"></p>
+
+    </div>
+
+    <!-- DERECHA -->
+    <div class="right">
+
+        <table id="tablaResultados">
+
+            <thead>
+                <tr>
+                    <th>Cara</th>
+                    <th>Frecuencia</th>
+                    <th>Probabilidad</th>
+                    <th>Prob. Acumulada</th>
+                </tr>
+            </thead>
+
+            <tbody id="cuerpoTabla">
+                <tr><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+                <tr><td>2</td><td>0</td><td>0</td><td>0</td></tr>
+                <tr><td>3</td><td>0</td><td>0</td><td>0</td></tr>
+                <tr><td>4</td><td>0</td><td>0</td><td>0</td></tr>
+                <tr><td>5</td><td>0</td><td>0</td><td>0</td></tr>
+                <tr><td>6</td><td>0</td><td>0</td><td>0</td></tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

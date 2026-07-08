@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Programa de Dado</title>
+    <link rel="stylesheet" href="styles.css">       <!--conectar el archivo CSS-->
+</head>
+
+<body>
+
+<h1>Simulación de Lanzamientos de Dado 🎲</h1>
+
+<div class="container">         <!--Container principal-->
+
+    <!-- IZQUIERDA -->
+    <div class="left">
+
+        <label>¿Cuántos dados quieres lanzar?</label>
+        <input type="number" id="dadosInput" value="" min="1">
+
+        <br><br>
+
+        <label>¿Cuántos tiros quieres?</label>
+        <input type="number" id="tirosInput" value="" min="1">
+
+        <br><br>
+
+        <button onclick="simular()">Lanzar</button>         <!--Ejecutar la funcion simular del javascript-->
+
+        <div id="dado">🎲</div>
+
+        <p id="status"></p>
+
+    </div>
+
+    <!-- DERECHA -->
+    <div class="right">
+
+        <div class="tabla-scroll">
+
+            <table id="tablaResultados">
+
+                <thead>
+                <tr>
+                    <th>Dado</th>
+                    <th>Cara</th>
+                    <th>Frecuencia</th>
+                    <th>Frecuencia Abs. Acumulada</th>
+                    <th>Frecuencia Relativa</th>
+                    <th>Frecuencia Rel. Acumulada</th>
+                </tr>
+                </thead>
+
+                <tbody id="cuerpoTabla"> <!--Cuerpo de la tabla donde JavaScript insertará los resultados-->
+                    <tr><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+                    <tr><td>0</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+                </tbody>
+
+            </table>
+
+        </div>
+        
+        <button class="botonExcel" onclick="exportarExcel()">   
+            Exportar a Excel            
+        </button>
+
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script> <!-- Librería para exportar a Excel -->
+
+<script src="script1.js"></script>       <!--conectar el archivo JavaScript-->
+
+</body>
+</html>
+

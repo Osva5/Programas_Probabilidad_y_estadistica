@@ -1,0 +1,149 @@
+body{
+    font-family:sans-serif;     /*Letra sencilla*/
+    margin:0;
+    background:#1f2937;
+}
+
+/* TITULO */
+h1{
+    text-align:center;
+    color:white;
+    margin-top:20px;
+}
+
+/* CONTENEDOR */
+.container{
+    width:100%;
+    height:90vh;
+    display:flex;       /*Dividimos el contenedor en dos partes*/
+}
+
+/* IZQUIERDA (DADO Y CONTROLES) */
+.left{
+    width:50%;
+    background:#f3f4f6;
+    display:flex;
+    flex-direction:column;      /*Apilar los elementos verticalmente*/
+    align-items:center;
+    justify-content:center;
+}
+
+/* DERECHA (TABLA) */
+.right{
+    width:50%;
+    background:white;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    padding-top:60px;
+}
+
+#dado{
+    font-size:90px;
+    width:250px;
+    height:200px;
+    line-height:200px;
+    margin:20px auto;
+    background:white;
+    border:4px solid black;
+    border-radius:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    white-space: nowrap;
+}
+
+.rolling{
+    animation:spin 0.2s infinite;       /*Animacion de giro del dado*/
+}
+
+@keyframes spin{            /*Animacion de giro del dado*/
+    0%{transform:rotate(0deg);}         
+    100%{transform:rotate(360deg);}
+}
+
+/* TABLA */
+table{
+    border-collapse:collapse;       /*Elimina los bordes duplicados*/
+    width:70%;
+}
+
+th,td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#2563eb;         /*Fondo azul con letras blancas*/
+    color:white;
+}
+
+/* Entrada */
+input{
+    padding:8px;
+    width:80px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* BOTON */
+button{
+    padding:8px 15px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;         /*Hacer que el cursor cambie a una mano*/
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+tr:last-child {
+    font-weight: bold;
+    background: #e5e7eb;
+}
+
+/* CONTENEDOR CON SCROLL */
+.tabla-scroll{
+
+    width:90%;
+    max-height:500px;
+
+    overflow-y:auto;
+    overflow-x:auto;
+
+    border:2px solid #ccc;
+    border-radius:10px;
+}
+
+
+/* Encabezado fijo */
+thead th{
+
+    position:sticky;
+    top:0;
+
+    background:#2563eb;
+    color:white;
+
+    z-index:1;
+}
+
+
+/*Boton Excel*/
+.botonExcel{
+    background:green;
+}
+
+.botonExcel:hover{
+    background:darkgreen;
+}

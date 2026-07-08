@@ -1,0 +1,99 @@
+body{
+    font-family:sans-serif;
+    margin:0;
+    background:#1f2937;
+}
+
+/* TITULO */
+h1{
+    text-align:center;
+    color:white;
+    margin-top:20px;
+}
+
+/* CONTENEDOR */
+.container{
+    width:100%;
+    height:90vh;
+    display:flex;
+}
+
+/* IZQUIERDA (DADO Y CONTROLES) */
+.left{
+    width:50%;
+    background:#f3f4f6;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+/* DERECHA (TABLA) */
+.right{
+    width:50%;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding-top:60px;
+}
+
+/* DADO */
+#dice{
+    font-size:120px;
+    width:150px;
+    height:150px;
+    line-height:150px;
+    margin:20px auto;
+    background:white;
+    border:4px solid black;
+    border-radius:20px;
+}
+
+.rolling{
+    animation:spin 0.2s infinite;
+}
+
+@keyframes spin{
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}
+
+/* TABLA */
+table{
+    border-collapse:collapse;
+    width:70%;
+}
+
+th,td{
+    border:1px solid #ccc;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+}
+
+/* INPUT */
+input{
+    padding:8px;
+    width:80px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* BOTON */
+button{
+    padding:8px 15px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
